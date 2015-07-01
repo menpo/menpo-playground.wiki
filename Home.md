@@ -1,1 +1,1 @@
-Welcome to the atomicmenpo wiki!
+# Atomicmenpo - Frequently Asked Questions
